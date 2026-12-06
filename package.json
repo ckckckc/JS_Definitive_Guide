@@ -4,7 +4,7 @@
   "description": "The note of leaning `JavaScript: The Definitive Guide, 6E` Part I. Core JavaScript.",
   "main": "src/main.js",
   "devDependencies": {
-    "eslint": "^8.38.0"
+    "eslint": "^10.16.0"
   },
   "scripts": {
     "test": "node --test ./test/**/*.js",
